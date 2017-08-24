@@ -14,6 +14,7 @@
             - android:gravity : กำหนดตำแหน่งของเนื้อหาภายใน object นั้นๆ
             - android:layout_gravity : กำหนดตำแหน่งของ object นั้นๆ
             - android:layout_weight : กำหนดค่าน้ำหนักของแต่ละ object มีค่าพื้นฐานเป็น 1 ส่วน
+        
         2.RelativeLayout
             RelativeLayout คือ View Group ตัวหนึ่งที่เอาไว้สำหรับแสดง Child View 
             โดยที่การจัดเรียงกันจะมีความสัมพันธ์หรือเกี่ยวข้องกัน
@@ -32,6 +33,7 @@
             - android:layout_marginTop : กำหนดให้ห่างจาก parent ด้านบน
             - android:layout_marginLeft : กำหนดให้ห่างจาก parent ด้านซ้าย
             - android:layout_marginBottom : กำหนดให้ห่างจาก parent ด้านล่าง
+        
         3.Constraint Layout 
                View ที่อยู่ใน Constrain Layout จะคล้ายๆกับ Relative Layout 
                ที่จะต้องไปอ้างอิง (Reference) กับตำแหน่งของ View ตัวอื่นๆ  
