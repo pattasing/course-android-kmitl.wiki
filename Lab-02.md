@@ -30,8 +30,14 @@
             - android:layout_toRightOf : จัดให้อยู่ด้านขวาของ parent ที่กำหนด
             - android:layout_toLeftOf : จัดให้อยู่ด้านซ้ายของ parent ที่กำหนด
             - android:layout_marginTop : กำหนดให้ห่างจาก parent ด้านบน
-android:layout_marginLeft=“16
-android:layout_marginBottom="16dp"
+            - android:layout_marginLeft : กำหนดให้ห่างจาก parent ด้านซ้าย
+            - android:layout_marginBottom : กำหนดให้ห่างจาก parent ด้านล่าง
+        3.Constraint Layout 
+               View ที่อยู่ใน Constrain Layout จะคล้ายๆกับ Relative Layout 
+               ที่จะต้องไปอ้างอิง (Reference) กับตำแหน่งของ View ตัวอื่นๆ  
+               หรือ Constrain Layout ที่เป็น Parent ของ View มันเอง 
+               ซึ่งจะมี Top, Bottom, Left และ Right งานด้วยการลากเส้นไปชนขอบ
+               หรือจุดด้านใดด้านหนึ่งของ parent ที่จะไปอ้างอิง
 ## Shortcut Android Studio
     Project quick fix (show intention actions and quick fixes) : Alt + Enter
     Basic code completion	                                   : Control + Space
