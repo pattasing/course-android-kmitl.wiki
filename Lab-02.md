@@ -9,7 +9,7 @@
             **** คำสั่ง ****
             - android:orientation : กำหนดว่า linear layout นั้นจะให้แบ่งเป็นแนวตั้งหรือแนวนอน
                                     กำหนด "vertical" แบ่งในแนวตั้ง และ
-	                            "horizontal" แบ่งในแนวนอน
+	                                "horizontal" แบ่งในแนวนอน
             - android:weightSum : กำหนดน้ำหนักของการแบ่งทั้งหมดใน layout นั้นๆ
             - android:gravity : กำหนดตำแหน่งของเนื้อหาภายใน object นั้นๆ
             - android:layout_gravity : กำหนดตำแหน่งของ object นั้นๆ
@@ -25,6 +25,13 @@
             - android:layout_centerHorizontal : จัดให้อยู่ตรงกลางในแนวนอน
             - android:layout_centerInParent : จัดให้อยู่ตรงกลางของทั้งหมด
             - android:layout_centerVertical : จัดให้อยู่ตรงกลางในแนวตั้ง
+            - android:layout_below : จัดให้อยู่ด้านล่างของ parent ที่กำหนด
+            - android:layout_above : จัดให้อยู่ด้านบนของ parent ที่กำหนด
+            - android:layout_toRightOf : จัดให้อยู่ด้านขวาของ parent ที่กำหนด
+            - android:layout_toLeftOf : จัดให้อยู่ด้านซ้ายของ parent ที่กำหนด
+            - android:layout_marginTop : กำหนดให้ห่างจาก parent ด้านบน
+android:layout_marginLeft=“16
+android:layout_marginBottom="16dp"
 ## Shortcut Android Studio
     Project quick fix (show intention actions and quick fixes) : Alt + Enter
     Basic code completion	                                   : Control + Space
