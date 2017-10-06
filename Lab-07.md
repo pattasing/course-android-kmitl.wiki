@@ -25,3 +25,21 @@ dependencies {
     compile 'com.squareup.retrofit2:converter-gson:2.3.0'
     testCompile 'junit:junit:4.12'
 }
+
+- สร้าง packet api
+- สร้าง interface LazyInstagramApi เป็นตัวเอาไว้กำหนดว่าเราจะไปเชื่อมต่อ Api อย่างไร
+- retrofit จะมี mapping 
+- String BASE_URL = "https://us-central1-retrofit-course.cloudfunctions.net"; ใส่ชื่อ host ชื่อ domain IP
+- all<String> getProfile(@Query("user") String userName); userName คือเราใส่เข้าไป user คือเอาไปหา
+- จะตอบกลับเมื่อมันเสร็จ
+- รวมๆนี่คือการ map
+- เรียกใช้ สร้าง Method นึง ใน mainActivity
+- รูปเข้า build.gradle ของ Project
+- glide ใช้โหลดรูป
+- สร้างช้างล่างที่เป็น Grid View ใช้ RecyelerView แนะนำให้ฝึกใช้บ่อยๆ (เป็น list เหมือนกัน) จารย์บอก list View ยากไป
+## RecyelerView
+- ประกอบด้วยสามส่วน
+1. ตัวแสดงผล
+2. ข้อมูลที่จะเอามาแสดงทั้งหมด จะจัดการที่ตรงนี้ Adapter คลุม Item ทั้งหมด
+3. แต่ละรูป แต่ละ item เราจะให้มันอยู่ใน ItemView
+- sync now ไม่ได้คือ build ไม่ได้ ก็ไม่ผ่านเลย เขียนโค้ดไปก็รันไม่ผ่าน
