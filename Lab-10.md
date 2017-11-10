@@ -15,3 +15,7 @@
 Note เขียน code ใครก็เขียนได้ แต่เขียนให้ดี เขียนยาก
 - Mockito จำลองการทำงานต่างๆได้
 - JUnit ตอนนี้เราใช้ version 4
+
+* Lab 10
+- ถ้าเรา test ที่เดิมกับ Espresso จะต้องการ Immulator เดะไม่มีแล้วพัง
+- ครั้งนี้ test อยู่ที่ folder app/src/test
