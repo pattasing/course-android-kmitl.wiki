@@ -19,3 +19,14 @@ Note เขียน code ใครก็เขียนได้ แต่เ�
 * Lab 10
 - ถ้าเรา test ที่เดิมกับ Espresso จะต้องการ Immulator เดะไม่มีแล้วพัง
 - ครั้งนี้ test อยู่ที่ folder app/src/test
+- config เพิ่ม ที่ gradle ด้วย
+- code coverage คือ มี test มาครอบคลุมมันเยอะหรือน้อย กี่ % เครื่องที่ใช้เลยคือ Jacoco
+-  debug {
+            testCoverageEnabled true //บอกว่าให้เปิด การบันทึกผลของ Coverage (เก็บผลอ่ะแหละ ตอนแรกมันปิด)
+        } บรรทัด 16 ใน Gradle 
+- jacoco {
+    toolVersion = "0.7.4+" //บอกว่าใช้ version ไหน ถ้าไม่บอกมันจะให้ใช้ ล่าสุด อาจจะทำให้พังได้
+}
+- android studio มี bug มันไม่เก็บผลให้อ่ะ ตั้งแต่บรรทัดที่ 42 ลง เป็นการ custom gradle ละ เขียน fullCoverageReport สั่งอันนี้จะสร้าง coverage report ให้ ตรง fileFilter คือไม่เอาไฟล์ใน [] นั้นๆ
+
+- Monkey testing adb
