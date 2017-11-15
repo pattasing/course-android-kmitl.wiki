@@ -1,6 +1,9 @@
 # Basic Unit Testing with Android
 * เป็นการทดสอบระดับ code code แต่บรรทัด เขียนถูกต้องรึเปล่า
 * มีค่าเทสคลุม code บรรทัดใดบ้าง (ควรคลุมทุกบรรทัด)
+
+![](http://69.164.212.71/wp-content/uploads/2015/03/Agile-Testing-Quadrants.png)
+
 * Q1 Automated ทดสอบอัตโนมัติ ทำงานซ้ำๆได้ตลอด ไม่มีคน (final project ควรมี) ทดสอบได้เลย ไม่ต้อง run app ขึ้นมา
 * Q2 Automation & Manual พยายาม Auto แล้ว แต่บางอย่างก็ยังต้องใช้คน
 * Q3 Manual เช่นทดสอบความสวยงาม ใช้ง่ายอะไรงี้
