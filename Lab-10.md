@@ -10,9 +10,10 @@
 * Q4 Tools เช่นต้องทดสอบกับพวก network
 
 ## Mobile Testing (เป็นขี้ ขี้ปิรามิิด = ='')
-1. UI Testing เรียนแล้ว (final project) เครื่องมือ Espresso/UI Automator (เป็นด้านของคนใช้งาน ด้าน flow success)
-2. UI-less Testing คล้าย UI แต่ไม่เปิด UI ขึ้นมา เครื่องมือ Instrumentation test
-3. Unit Testing เครื่องมือ JUnit + Mockito จำนวน Unit test ต้องมากกว่า UI test (check ทั้ง success และ ไม่ success logic)
+![](https://ih1.redbubble.net/image.185857456.9127/sticker,375x360-bg,ffffff.u3.png)
+1. UI Testing เรียนแล้ว (final project) เครื่องมือ Espresso/UI Automator (เป็นด้านของคนใช้งาน ด้าน flow success) ด้านบน test น้อย
+2. UI-less Testing คล้าย UI แต่ไม่เปิด UI ขึ้นมา เครื่องมือ Instrumentation test ตรงกลางก็ test กลางๆ
+3. Unit Testing เครื่องมือ JUnit + Mockito จำนวน Unit test ต้องมากกว่า UI test (check ทั้ง success และ ไม่ success logic) ล่างสุด testเยอะ
 * Android มีมาให้อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม
 
 Note เขียน code ใครก็เขียนได้ แต่เขียนให้ดี เขียนยาก
@@ -20,7 +21,7 @@ Note เขียน code ใครก็เขียนได้ แต่เ�
 - JUnit ตอนนี้เราใช้ version 4
 
 * Lab 10
-- ถ้าเรา test ที่เดิมกับ Espresso จะต้องการ Immulator เดะไม่มีแล้วพัง
+- ถ้าเรา test ที่เดิมกับ Espresso จะต้องการ emulator เดะไม่มีแล้วพัง
 - ครั้งนี้ test อยู่ที่ folder app/src/test
 - config เพิ่ม ที่ gradle ด้วย
 - code coverage คือ มี test มาครอบคลุมมันเยอะหรือน้อย กี่ % เครื่องที่ใช้เลยคือ Jacoco
@@ -32,4 +33,4 @@ Note เขียน code ใครก็เขียนได้ แต่เ�
 }
 - android studio มี bug มันไม่เก็บผลให้อ่ะ ตั้งแต่บรรทัดที่ 42 ลง เป็นการ custom gradle ละ เขียน fullCoverageReport สั่งอันนี้จะสร้าง coverage report ให้ ตรง fileFilter คือไม่เอาไฟล์ใน [] นั้นๆ
 
-- Monkey testing adb
+- Monkey testing adb สร้างลิงขึ้นมา กี่ตัวก็แล้วแต่เรา มากด App เราเล่นมั่วๆ เพื่อ test ว่า app จะพังไหม
